@@ -1,0 +1,30 @@
+name: Assemble builds
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_chunks/**"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join chunks
+        run: |
+          set -e
+          if ls _chunks/cinecore-pass23.part* >/dev/null 2>&1; then
+            cat $(ls _chunks/cinecore-pass23.part* | sort) > cinecore-pass23.html
+            rm -rf _chunks
+          fi
+      - name: Commit assembled file
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Assemble CineCore build from chunks"
+          git push
