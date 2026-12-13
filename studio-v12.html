@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="aim-studio-version" content="v12 PB-45"><title>AIM World Studio</title>
 <style>
 :root{--bg:#0B0B0B;--p0:#0f1012;--p1:#131417;--p2:#191a1e;--line:#1f2024;--line2:#2a2b30;--tx:#ECEAE4;--mu:#8C8A84;--mu2:#5d5c58;--gold:#F0C36A;--gold2:#E39B4B;--cy:#78D6E2;--ok:#7BD88F;--r:10px;
@@ -207,7 +207,7 @@ input.tod::-webkit-slider-runnable-track{background:linear-gradient(90deg,#0d142
       <div class="row" style="display:none"><div class="h"><span>Sun elevation</span><output id="oSun">8.1°</output></div><input type="range" id="sSun" min="-30" max="75" value="8" disabled style="--tc:#f0c36a"></div>
       <div class="row"><div class="h"><span>Exposure</span><output id="oEv">+0.0 EV</output></div><input type="range" id="sEv" min="-30" max="30" value="0"></div>
       <div class="row"><div class="h"><span>Cloud cover</span><output id="oCov">30%</output></div><input type="range" id="sCov" min="0" max="100" value="30"></div>
-      <div class="row"><div class="h"><span>Surf &amp; wind</span><output id="oWind">2 m/s</output></div><input type="range" id="sWind" min="0" max="25" value="2"></div>
+      <div class="row"><div class="h"><span>Surf & wind</span><output id="oWind">2 m/s</output></div><input type="range" id="sWind" min="0" max="25" value="2"></div>
     </div>
         <div class="panel" id="gi">
       <div class="row"><div class="h"><span>Radiance Cascades GI</span><label class="tg"><input type="checkbox" id="giOn" checked><span></span></label></div><div class="h"><span class="cap" style="letter-spacing:.06em;font-weight:500">4 cascades · multibounce</span><output id="oGI">1.00</output></div><input type="range" id="sGI" min="0" max="200" value="100"></div>
@@ -229,7 +229,7 @@ input.tod::-webkit-slider-runnable-track{background:linear-gradient(90deg,#0d142
       <div class="h" style="display:flex;justify-content:space-between;margin-bottom:8px"><span class="cap">Compiled World Manifest</span><span class="cap" style="color:var(--cy)" id="mfSum">18 chunks · 500 m</span></div>
       <div class="mf" id="mf"></div>
     </div></div>
-  <div class="if"><span class="note" id="ifNote">Streaming contract: 160 MB resident · 1024 MB budget · 0 hitches in kernel sim</span><span class="sp" style="flex:1"></span><button class="btn" id="closeIngest">Cancel</button><button class="btn pri">Compile &amp; bake first pass</button></div>
+  <div class="if"><span class="note" id="ifNote">Streaming contract: 160 MB resident · 1024 MB budget · 0 hitches in kernel sim</span><span class="sp" style="flex:1"></span><button class="btn" id="closeIngest">Cancel</button><button class="btn pri">Compile & bake first pass</button></div>
 </div></div>
 <script>/* AIM CineCore v2 :: celestial_weather_v2.cjs
  * Physical sun, moon, stars, multi-layer clouds and dynamic weather for WebGL2 (GLSL ES 3.00). ZERO GLSL loops:
