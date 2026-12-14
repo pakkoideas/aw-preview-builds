@@ -15,10 +15,12 @@ jobs:
       - name: Join chunks
         run: |
           set -e
-          if ls _chunks/cinecore-pass23.part* >/dev/null 2>&1; then
-            cat $(ls _chunks/cinecore-pass23.part* | sort) > cinecore-pass23.html
-            rm -rf _chunks
-          fi
+          for b in cinecore-pass23 cinecore-pass24; do
+            if ls _chunks/$b.part* >/dev/null 2>&1; then
+              cat $(ls _chunks/$b.part* | sort) > $b.html
+            fi
+          done
+          rm -rf _chunks
       - name: Commit assembled file
         run: |
           set -e
